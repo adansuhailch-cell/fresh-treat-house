@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Products | Cakes, Pastries & Desserts</title>
+    <meta name="description"
+        content="Explore fresh bakery products including cakes, pastries, donuts, and coffee at Fresh Treat House in Lahore.">
+    <meta name="keywords"
+        content="fresh bakery in Lahore, bakery desserts, birthday cakes Lahore, donuts and pastries Lahore, fresh baked goods, sweet treats bakery">
+
+    <meta property="og:title" content="Bakery Products | Cakes, Pastries & Desserts">
+    <meta property="og:description" content="Browse our full menu of cakes, pastries, donuts, coffee and brunch items.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧁</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header" id="mainHeader">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Fresh Treat House Home">
+                <span class="logo-icon">&#9829;</span> Fresh Treat House
+            </a>
+            <nav class="nav" id="mainNav" aria-label="Main Navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Products</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <section class="products-hero">
+        <div class="container">
+            <span class="section-label">Our Menu</span>
+            <h1 class="section-title">Fresh Cakes, Pastries & More</h1>
+            <p class="section-desc">Handmade daily with love. Click a category to filter.</p>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--white); padding-top: 40px;">
+        <div class="container">
+            <div class="filter-tabs animate">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="donuts">Donuts & Cookies</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="brunch">Brunch</button>
+            </div>
+
+            <div class="product-grid">
+                <!-- Cakes -->
+                <div class="card product-item animate" data-category="cakes">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80"
+                            alt="Birthday cakes Lahore - Chocolate celebration cake" loading="lazy">
+                        <span class="card-badge">Top Pick</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Chocolate Celebration Cake</h4>
+                        <p class="card-text">Moist chocolate sponge with ganache frosting. Perfect for birthdays.</p>
+                        <span class="card-price">Rs. 2,800</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="cakes">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=600&q=80"
+                            alt="Wedding cake tiered white floral design Lahore bakery" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Elegant Wedding Tier</h4>
+                        <p class="card-text">Three-tier vanilla bean cake with fondant florals.</p>
+                        <span class="card-price">Rs. 15,000</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="cakes">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80"
+                            alt="Custom red velvet cake slice fresh bakery Lahore" loading="lazy">
+                        <span class="card-badge">Best Seller</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Red Velvet Dream</h4>
+                        <p class="card-text">Classic red velvet with cream cheese frosting.</p>
+                        <span class="card-price">Rs. 3,200</span>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="card product-item animate" data-category="pastries">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80"
+                            alt="Fresh butter croissant pastry display bakery shop" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Butter Croissant</h4>
+                        <p class="card-text">72-layer laminated dough, baked golden.</p>
+                        <span class="card-price">Rs. 350</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="pastries">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=600&q=80"
+                            alt="Blueberry cheesecake fresh bakery desserts Lahore" loading="lazy">
+                        <span class="card-badge">New</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Blueberry Cheesecake</h4>
+                        <p class="card-text">Creamy New York style with berry compote.</p>
+                        <span class="card-price">Rs. 650 / slice</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="pastries">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476d?auto=format&fit=crop&w=600&q=80"
+                            alt="Fudge brownies fresh baked goods Lahore" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Fudge Brownies</h4>
+                        <p class="card-text">Dense, gooey chocolate brownies with walnuts.</p>
+                        <span class="card-price">Rs. 280</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="pastries">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=600&q=80"
+                            alt="Fresh fruit tart pastry bakery café near me" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Seasonal Fruit Tart</h4>
+                        <p class="card-text">Crisp pastry shell with custard and fresh fruits.</p>
+                        <span class="card-price">Rs. 520</span>
+                    </div>
+                </div>
+
+                <!-- Donuts & Cookies -->
+                <div class="card product-item animate" data-category="donuts">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80"
+                            alt="Glazed donuts box fresh donuts and pastries Lahore" loading="lazy">
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Classic Glazed Donuts</h4>
+                        <p class="card-text">Box of 6 signature glazed rings.</p>
+                        <span class="card-price">Rs. 850</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="donuts">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1551106652-a5bcf4b2915d?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate frosted donuts sweet treats bakery" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Chocolate Frosted Donuts</h4>
+                        <p class="card-text">Rich cocoa glaze with rainbow sprinkles.</p>
+                        <span class="card-price">Rs. 900</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="donuts">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1499636138143-bd649025ebd1?auto=format&fit=crop&w=600&q=80"
+                            alt="Chocolate chip cookies fresh baked Lahore" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Chocolate Chip Cookies</h4>
+                        <p class="card-text">Chewy center, crisp edges, real chocolate chunks.</p>
+                        <span class="card-price">Rs. 200</span>
+                    </div>
+                </div>
+
+                <!-- Coffee -->
+                <div class="card product-item animate" data-category="coffee">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80"
+                            alt="Cappuccino coffee shop in Lahore" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Classic Cappuccino</h4>
+                        <p class="card-text">Double shot espresso with velvety foam.</p>
+                        <span class="card-price">Rs. 480</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="coffee">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80"
+                            alt="Caramel latte art coffee at Fresh Treat House" loading="lazy">
+                        <span class="card-badge">Barista's Pick</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Caramel Latte</h4>
+                        <p class="card-text">Smooth espresso with steamed milk and caramel.</p>
+                        <span class="card-price">Rs. 550</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="coffee">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=600&q=80"
+                            alt="Hot chocolate winter drink Lahore café" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Belgian Hot Chocolate</h4>
+                        <p class="card-text">Rich, creamy cocoa topped with marshmallows.</p>
+                        <span class="card-price">Rs. 520</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="coffee">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+                            alt="Iced cold coffee summer drink Lahore bakery" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Iced Cold Coffee</h4>
+                        <p class="card-text">Chilled brew with vanilla and cream.</p>
+                        <span class="card-price">Rs. 450</span>
+                    </div>
+                </div>
+
+                <!-- Brunch -->
+                <div class="card product-item animate" data-category="brunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80"
+                            alt="Club sandwich brunch menu Lahore café" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Gourmet Club Sandwich</h4>
+                        <p class="card-text">Triple-decker with grilled chicken and fresh veggies.</p>
+                        <span class="card-price">Rs. 750</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="brunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80"
+                            alt="Fluffy pancakes with syrup best brunch in Lahore" loading="lazy">
+                        <span class="card-badge">Brunch Fav</span>
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Fluffy Pancake Stack</h4>
+                        <p class="card-text">Served with maple syrup and seasonal berries.</p>
+                        <span class="card-price">Rs. 680</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="brunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1562376552-0d160a2c3e1c?auto=format&fit=crop&w=600&q=80"
+                            alt="Belgian waffles brunch table setup" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Belgian Waffles</h4>
+                        <p class="card-text">Crispy outside, soft inside, with whipped cream.</p>
+                        <span class="card-price">Rs. 720</span>
+                    </div>
+                </div>
+                <div class="card product-item animate" data-category="brunch">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=600&q=80"
+                            alt="Cheese omelette platter breakfast Lahore" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title">Cheese Omelette Platter</h4>
+                        <p class="card-text">Three-egg omelette with toast and sautéed mushrooms.</p>
+                        <span class="card-price">Rs. 650</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="color: var(--text-light); margin-bottom: 1rem;">Looking for something custom? We do
+                    personalized orders too.</p>
+                <a href="contact.html#order" class="btn btn-primary">Request Custom Order</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" style="color: var(--white);">
+                        <span class="logo-icon">&#9829;</span> Fresh Treat House
+                    </a>
+                    <p class="footer-text">Lahore's premium destination for fresh cakes, pastries, coffee, and brunch.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html">Cakes</a></li>
+                        <li><a href="products.html">Pastries</a></li>
+                        <li><a href="products.html">Coffee</a></li>
+                        <li><a href="products.html">Brunch</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Visit Us</h4>
+                    <ul class="footer-links">
+                        <li>123 MM Alam Road, Gulberg III</li>
+                        <li>Lahore, Punjab 54000</li>
+                        <li><a href="tel:+923211234567">+92 321 1234567</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fresh Treat House. All rights reserved.</p>
+                <p>Fresh bakery in Lahore | Bakery desserts | Coffee shop in Lahore</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
